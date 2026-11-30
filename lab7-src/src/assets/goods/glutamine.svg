@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#f6f7f9"/>
+  <ellipse cx="150" cy="276" rx="100" ry="10" fill="#000000" opacity="0.08"/>
+  <rect x="80" y="70" width="140" height="30" rx="6" fill="#2b2b2b"/>
+  <rect x="85" y="96" width="130" height="174" rx="14" fill="#1c7ed6"/>
+  <rect x="85" y="140" width="130" height="80" fill="#e7f5ff"/>
+  <text x="150" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#1c7ed6">GLUTAMINE</text>
+  <text x="150" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#555">POWDER</text>
+  <rect x="98" y="108" width="12" height="150" rx="6" fill="#ffffff" opacity="0.25"/>
+</svg>
