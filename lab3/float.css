@@ -1,0 +1,78 @@
+/* Лабораторна робота №3, завдання 1: верстка макета варіанта 3 за технологією float.
+   Усі ширини блоків задано у відсотках. */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #222222;
+}
+
+#container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+/* Верхній блок: зображення на всю ширину */
+#header {
+    width: 100%;
+    height: 180px;
+    background-color: #6ef559;
+    overflow: hidden;
+}
+#header img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Середній ряд: два блоки, що обтікаються (float).
+   overflow: hidden очищує float, щоб футер не піднявся вгору.
+   Градієнт з двох кольорів фарбує фон на всю висоту ряду (стовпці однакової висоти). */
+#middle {
+    width: 100%;
+    overflow: hidden;
+    background: linear-gradient(to right, #9090fa 25%, #aee6f6 25%);
+}
+
+#menu {
+    float: left;
+    width: 25%;
+    padding: 20px 15px;
+    background-color: #9090fa;
+}
+#menu h2 {
+    margin-bottom: 10px;
+}
+#menu p {
+    margin-bottom: 10px;
+}
+#menu ul {
+    padding-left: 18px;
+}
+
+#content {
+    float: right;
+    width: 75%;
+    background-color: #aee6f6;
+}
+#content img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Нижній блок: текст на всю ширину */
+#footer {
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+    background-color: #faf3b4;
+}
