@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Лабораторна робота №5: події JavaScript і регулярні вирази — Качановський Кирило Станіславович, ІО-45">
+    <title>Качановський К.С., ІО-45, ЛР №5, варіант 13 (форма), варіант 3 (таблиця)</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Лабораторна робота №5</h1>
+
+    <section>
+        <h2>Завдання 1. Форма з перевіркою (варіант 13)</h2>
+        <p class="note">Поля за варіантом 13: рядки 1, 3, 4, 6, 8 таблиці 2. Формат кожного поля наведено праворуч (Т — текст, Ч — число).</p>
+
+        <form id="studentForm" novalidate>
+            <div class="row" id="row-pib">
+                <label for="pib">ПІБ</label>
+                <input type="text" id="pib" name="pib" placeholder="Качановський К.С." autocomplete="off">
+                <span class="format">ТТТТТТ Т.Т.</span>
+            </div>
+            <div class="row" id="row-group">
+                <label for="group">Група</label>
+                <input type="text" id="group" name="group" placeholder="ІО-45" autocomplete="off">
+                <span class="format">ТТ-ЧЧ</span>
+            </div>
+            <div class="row" id="row-phone">
+                <label for="phone">Телефон</label>
+                <input type="text" id="phone" name="phone" placeholder="(067)-123-45-67" autocomplete="off">
+                <span class="format">(ЧЧЧ)-ЧЧЧ-ЧЧ-ЧЧ</span>
+            </div>
+            <div class="row" id="row-faculty">
+                <label for="faculty">Факультет</label>
+                <input type="text" id="faculty" name="faculty" placeholder="ФІОТ" autocomplete="off">
+                <span class="format">ТТТТ</span>
+            </div>
+            <div class="row" id="row-address">
+                <label for="address">Адреса</label>
+                <input type="text" id="address" name="address" placeholder="м. 123456" autocomplete="off">
+                <span class="format">м. ЧЧЧЧЧЧ</span>
+            </div>
+            <div class="buttons">
+                <button type="submit">Перевірити</button>
+                <button type="reset">Очистити</button>
+            </div>
+        </form>
+        <p id="formMessage" class="message"></p>
+    </section>
+
+    <section>
+        <h2>Завдання 2. Таблиця 6×6 (варіант 3)</h2>
+        <p class="note">
+            Клітинка №3: наведення — випадковий колір; клік — колір з палітри;
+            подвійний клік — колір з палітри для всіх клітинок головної діагоналі.
+        </p>
+        <p>
+            <label for="palette">Колір з палітри:</label>
+            <input type="color" id="palette" value="#ff8800">
+            <button type="button" id="resetTable">Скинути кольори</button>
+        </p>
+        <table id="grid"></table>
+    </section>
+
+    <footer>
+        <p>© 2026 Качановський К.С., ІО-45. Лабораторна робота №5, «Основи FE-технологій».</p>
+    </footer>
+</body>
+</html>
