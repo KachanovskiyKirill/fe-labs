@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -56,6 +56,7 @@
     <main>
         <!-- ===== Слайдер тварин ===== -->
         <section class="pets" id="pets">
+            <h2 class="visually-hidden">Our pets</h2>
             <div class="carousel" data-carousel data-visible="4,2,1">
                 <div class="carousel-window">
                     <ul class="carousel-track">
@@ -190,7 +191,7 @@
 
     <footer class="footer" id="contact">
         <p><strong>PetShelter</strong> · Kyiv, Ukraine · <a href="mailto:hello@petshelter.example">hello@petshelter.example</a></p>
-        <p>© 2026 Качановський К.С., ІО-45. Лабораторна робота №8, варіант 13, «Основи FE-технологій».</p>
+        <p lang="uk">© 2026 Качановський К.С., ІО-45. Лабораторна робота №8, варіант 13, «Основи FE-технологій».</p>
     </footer>
 
     <!-- ===== Модальне вікно з формою ===== -->
@@ -218,10 +219,10 @@
                 </select>
             </div>
 
-            <p class="form-error" id="formError"></p>
+            <p class="form-error" id="formError" lang="uk"></p>
             <button type="submit" class="btn btn-yellow">Send</button>
         </form>
-        <p class="form-success" id="formSuccess" hidden></p>
+        <p class="form-success" id="formSuccess" lang="uk" hidden></p>
     </dialog>
 
     <!-- ===== Модальне вікно «відео» ===== -->
@@ -230,7 +231,7 @@
             <button type="submit" class="modal-close" aria-label="Закрити">×</button>
         </form>
         <img src="img/video-yorkie.jpg" alt="Кадр з відео про притулок">
-        <p>Тут відтворюється відео про життя тварин у притулку (у навчальному макеті — кадр з відео).</p>
+        <p lang="uk">Тут відтворюється відео про життя тварин у притулку (у навчальному макеті — кадр з відео).</p>
     </dialog>
 </body>
 </html>
