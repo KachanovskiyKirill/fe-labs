@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Лабораторна робота №2: таблиця в HTML5 та зображення засобами CSS3 (position, transform), варіант 3">
+    <title>Качановський К.С., ІО-45, ЛР №2, варіант 3</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Завдання 1. Таблиця варіанта 3; nn = 03 → #038f8f та #f5f503 */
+        .var3 {
+            border-collapse: collapse;
+            table-layout: fixed;
+            width: 880px;
+        }
+        .var3 td {
+            border: 2px solid #000000;
+            padding: 6px 10px;
+            text-align: center;
+            vertical-align: middle;
+            font-size: 18px;
+        }
+
+        /* 1-й рядок: бірюзовий фон, темно-синій текст (контраст 4.71 : 1) */
+        .row1 td {
+            background-color: #038f8f;
+            color: #001428;
+        }
+        /* 2-й рядок: жовтий фон, темно-фіолетовий текст (контраст 12.34 : 1) */
+        .row2 td {
+            background-color: #f5f503;
+            color: #3b0a6e;
+        }
+
+        /* При наведенні кольори рядків змінюються на протилежні */
+        .row1:hover td {
+            background-color: #f5f503;
+            color: #3b0a6e;
+        }
+        .row2:hover td {
+            background-color: #038f8f;
+            color: #001428;
+        }
+
+        .h50 { height: 50px; }
+        .h62 { height: 62px; }
+    </style>
+</head>
+<body>
+    <h1>Лабораторна робота №2</h1>
+
+    <h2>Завдання 1. Таблиця (варіант 3)</h2>
+    <table class="var3">
+        <tr class="row1 h50">
+            <td rowspan="2">Качановський</td>
+            <td>Кирило</td>
+            <td colspan="2" rowspan="2">Станіславович</td>
+        </tr>
+        <tr class="row2 h50">
+            <td>ІО-45, ЛР-2, варіант 3</td>
+        </tr>
+        <tr class="h62">
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr class="h50">
+            <td></td>
+            <td></td>
+            <td colspan="2"></td>
+        </tr>
+    </table>
+
+    <h2>Завдання 2. Зображення (варіант 3)</h2>
+    <div class="figures">
+        <div class="figure">
+            <h3>1. За допомогою position</h3>
+            <div class="fig-position">
+                <div class="sq sq-blue"></div>
+                <div class="sq sq-yellow"></div>
+                <div class="sq sq-magenta"></div>
+            </div>
+        </div>
+
+        <div class="figure">
+            <h3>2. За допомогою transform</h3>
+            <div class="fig-transform">
+                <div class="sq sq-blue"></div>
+                <div class="sq sq-yellow"></div>
+                <div class="sq sq-magenta"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

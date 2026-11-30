@@ -1,0 +1,55 @@
+/* Лабораторна робота №2, завдання 2: зображення варіанта 3 */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.figure {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 60px;
+}
+
+/* Спільний вигляд трьох фігур: заокруглений квадрат із чорною рамкою */
+.sq {
+    box-sizing: border-box;
+    width: 120px;
+    height: 120px;
+    border: 2px solid #000000;
+    border-radius: 26px;
+}
+.sq-blue    { background-color: #b8cce4; }
+.sq-yellow  { background-color: #ffff00; }
+.sq-magenta { background-color: #cc0066; }
+
+
+/* ---------- 1. Розташування за допомогою position ----------
+   Контейнер position: relative, фігури position: absolute;
+   місце кожної задається через top і left.
+   Нахил квадратів (rotate) position дати не може, тому тут він
+   єдине використання transform. */
+.fig-position {
+    position: relative;
+    width: 330px;
+    height: 330px;
+}
+.fig-position .sq {
+    position: absolute;
+}
+.fig-position .sq-blue    { top: 38px;  left: 105px; transform: rotate(45deg); }
+.fig-position .sq-yellow  { top: 159px; left: 30px;  transform: rotate(15deg); }
+.fig-position .sq-magenta { top: 159px; left: 180px; transform: rotate(-15deg); }
+
+
+/* ---------- 2. Розташування за допомогою transform ----------
+   Жодного position/top/left: фігури лежать у звичайному потоці
+   (кожна на 120px нижче попередньої), а translate() зсуває їх
+   у потрібне місце, rotate() нахиляє. */
+.fig-transform {
+    width: 330px;
+    height: 360px;
+}
+.fig-transform .sq-blue    { transform: translate(105px, 38px) rotate(45deg); }
+.fig-transform .sq-yellow  { transform: translate(30px, 39px) rotate(15deg); }
+.fig-transform .sq-magenta { transform: translate(180px, -81px) rotate(-15deg); }
