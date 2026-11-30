@@ -1,0 +1,47 @@
+/* Лабораторна робота №4: стилі сторінки */
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 15px;
+    color: #222222;
+}
+
+/* Списки, на які можна клікати: відступи, щоб було видно колір фону */
+#hobbies,
+.movies {
+    padding: 12px 12px 12px 40px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#photos a {
+    text-decoration: none;
+}
+
+#photos img {
+    margin: 4px;
+    vertical-align: top;
+}
+
+.controls {
+    margin: 12px 0;
+}
+
+.controls button {
+    margin-right: 8px;
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.controls button:disabled {
+    cursor: not-allowed;
+}
+
+.hint {
+    font-size: 14px;
+    color: #555555;
+}
